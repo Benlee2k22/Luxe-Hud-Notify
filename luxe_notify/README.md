@@ -58,6 +58,6 @@ exports.luxe_notify:HideTextUI()
 ```
 
 ## Support
-Join the Luxe Studios Discord for help, updates and more releases.
+Join the [Luxe Studios Discord](https://discord.gg/JJVaJTVBpk) for help, updates and more releases.
 
 Free to use on your server. Please don't resell or reupload it as your own.

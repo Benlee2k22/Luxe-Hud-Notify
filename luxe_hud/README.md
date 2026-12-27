@@ -55,6 +55,6 @@ exports.luxe_hud:RelieveStress(source, 10)
 The events `qbx_hud:client:hideHud` and `qbx_hud:client:showHud` also work.
 
 ## Support
-Join the Luxe Studios Discord for help, updates and more releases.
+Join the [Luxe Studios Discord](https://discord.gg/JJVaJTVBpk) for help, updates and more releases.
 
 Free to use on your server. Please don't resell or reupload it as your own.

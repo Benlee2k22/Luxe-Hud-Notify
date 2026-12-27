@@ -1,5 +1,5 @@
 # Luxe HUD + Luxe Notify
-**By Luxe Studios** · Free FiveM release
+**By Luxe Studios** · Free FiveM release · [Join the Discord](https://discord.gg/JJVaJTVBpk)
 
 Two scripts with one look: a fully customisable HUD built for **Qbox**, and standalone notifications, progress bar and interaction prompt.
 
@@ -27,6 +27,6 @@ Full setup, config options and exports are in each folder's README:
 - [Luxe Notify README](luxe_notify/README.md)
 
 ## Support
-Join the Luxe Studios Discord for help, updates and more releases.
+Join the [Luxe Studios Discord](https://discord.gg/JJVaJTVBpk) for help, updates and more releases.
 
 Free to use on your server. Please don't resell or reupload it as your own.
